@@ -1,7 +1,9 @@
-## Hi there 👋
+## Hi there, I'm Kamini Patil
+
+I am a **BI developer & Data analyst** with 3+ years of experience building enterprise dashboards, data models, and automated reporting pipelines.
 
 <!--
-**kamini-patil-bi/kamini-patil-bi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**kamini-patil-bi/kamini-patil-bi** i
 
 Here are some ideas to get you started:
 
